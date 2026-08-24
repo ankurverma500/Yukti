@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "ignoreCommand": "bash ../../scripts/vercel-ignore-changeset-release.sh"
+  "ignoreCommand": "bash ../../scripts/vercel-ignore-changeset-release.sh",
+  "buildCommand": "pnpm exec turbo run build --filter=@assistant-ui/docs..."
 }
